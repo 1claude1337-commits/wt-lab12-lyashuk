@@ -1,7 +1,7 @@
 using Microsoft.EntityFrameworkCore;
-using wt_lab8_8razor_postgresql_lyashuk.Models;
+using wt_lab12_12auth_validation_lyashuk.Models;
 
-namespace wt_lab8_8razor_postgresql_lyashuk.Data;
+namespace wt_lab12_12auth_validation_lyashuk.Data;
 
 public class AppDbContext : DbContext
 {
@@ -11,4 +11,5 @@ public class AppDbContext : DbContext
     }
 
     public DbSet<Player> Players => Set<Player>();
+    public DbSet<User> Users => Set<User>();
 }

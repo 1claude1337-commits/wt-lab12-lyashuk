@@ -1,9 +1,9 @@
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;
-using wt_lab8_8razor_postgresql_lyashuk.Data;
-using wt_lab8_8razor_postgresql_lyashuk.Models;
+using wt_lab12_12auth_validation_lyashuk.Data;
+using wt_lab12_12auth_validation_lyashuk.Models;
 
-namespace wt_lab8_8razor_postgresql_lyashuk.Pages.Players;
+namespace wt_lab12_12auth_validation_lyashuk.Pages.Players;
 
 public class CreateModel : PageModel
 {

@@ -1,5 +1,5 @@
 using Microsoft.EntityFrameworkCore;
-using wt_lab8_8razor_postgresql_lyashuk.Data;
+using wt_lab12_12auth_validation_lyashuk.Data;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -13,6 +13,8 @@ var connectionString = NormalizePostgresConnectionString(rawConnectionString);
 builder.Services.AddDbContext<AppDbContext>(options =>
     options.UseNpgsql(connectionString));
 
+// Добавлено для WT-12
+builder.Services.AddSession(); 
 builder.Services.AddRazorPages();
 
 var app = builder.Build();
@@ -27,6 +29,9 @@ app.UseHttpsRedirection();
 app.UseStaticFiles();
 
 app.UseRouting();
+
+// Добавлено для WT-12 (строго после UseRouting и до UseAuthorization)
+app.UseSession(); 
 
 app.UseAuthorization();
 
