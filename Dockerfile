@@ -1,9 +1,6 @@
 FROM mcr.microsoft.com/dotnet/sdk:9.0 AS build
 WORKDIR /src
 
-COPY ["wt_lab12_12auth_validation_lyashuk.csproj", "./"]
-RUN dotnet restore "./wt_lab12_12auth_validation_lyashuk.csproj"
-
 COPY ["wt-lab12-12auth-validation-lyashuk.csproj", "./"]
 RUN dotnet restore "./wt-lab12-12auth-validation-lyashuk.csproj"
 
